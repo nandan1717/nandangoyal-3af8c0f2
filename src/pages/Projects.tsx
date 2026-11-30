@@ -3,7 +3,7 @@ import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { Code, Briefcase, ExternalLink, ArrowRight } from "lucide-react";
+import { Code, Briefcase, ExternalLink, ArrowRight, Clapperboard } from "lucide-react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import isybEcosystem from "@/assets/isyb-ecosystem.png";
@@ -33,6 +33,28 @@ const Projects = () => {
 
   const projects = [
     {
+      title: "AI Reel Automation",
+      org: "AI Content Systems, built and run with AI agents",
+      highlights: [
+        "End-to-end pipeline: trend scan, script, AI voiceover, footage, burned-in subtitles, edit, publish",
+        "@will.it.code leads the network: 310 followers, the highest following and fastest growth of all the channels",
+        "Faceless channels across tech, space science, fashion, and a client business in Bathinda",
+        "Every channel runs its own locked format, tuned daily from performance data",
+        "Publishes daily to Instagram and YouTube with no manual editing"
+      ],
+      icon: Clapperboard,
+      status: "2025 – Present · Live · Daily",
+      techStack: ["AI Agents", "FFmpeg", "Remotion", "Speechify", "ElevenLabs", "Pexels", "Jamendo", "Python"],
+      links: [
+        { url: "https://www.instagram.com/will.it.code/", label: "@will.it.code" },
+        { url: "https://www.instagram.com/itsexperimentals_/", label: "@itsexperimentals_" },
+        { url: "https://www.youtube.com/channel/UCwoz4U3N65EqaUl9us6JVpw", label: "Its Experimentals on YouTube" },
+        { url: "https://www.instagram.com/style_outfits66/", label: "@style_outfits66" },
+        { url: "https://www.instagram.com/mngargtradingco/", label: "@mngargtradingco" },
+        { url: "https://www.instagram.com/the.space.company_/", label: "@the.space.company_" }
+      ],
+    },
+    {
       title: "ISupportYou",
       org: "Project Management Internship, I Support Your Business",
       highlights: [
@@ -48,6 +70,23 @@ const Projects = () => {
       link: "https://www.isupportyouprogram.com",
       caseStudyLink: "/isupportyou",
       screenshots: [isybEcosystem, isybEvents, isybPortfolio],
+    },
+    {
+      title: "Networking Pilot",
+      org: "Founder & Product Manager",
+      highlights: [
+        "AI alignment score per event based on resume analysis",
+        "Personalized elevator pitch per event with tone toggle (Pro / Casual / Bold)",
+        "Client-side PII scrubbing before any data reaches the Gemini API",
+        "Row Level Security on every Supabase table by design",
+        "Dual platform — web (Next.js) & mobile (Expo) from a single Turborepo",
+        "Automated nudge & re-engagement email pipelines via Resend"
+      ],
+      logo: networkingPilotLogo,
+      status: "2025 · Live · Shipped",
+      techStack: ["Next.js", "Expo", "Supabase", "Gemini AI", "Turborepo", "Resend", "TypeScript"],
+      link: "https://networkingpilot.ca",
+      caseStudyLink: "/networking-pilot",
     },
     {
       title: "Vibe Coding",
@@ -67,23 +106,6 @@ const Projects = () => {
         { url: "https://www.isupportyouprogram.com", label: "I Support Your Business" },
         { url: "https://www.mngarg.com", label: "MN Garg Trading Co." }
       ]
-    },
-    {
-      title: "Networking Pilot",
-      org: "Founder & Product Manager",
-      highlights: [
-        "AI alignment score per event based on resume analysis",
-        "Personalized elevator pitch per event with tone toggle (Pro / Casual / Bold)",
-        "Client-side PII scrubbing before any data reaches the Gemini API",
-        "Row Level Security on every Supabase table by design",
-        "Dual platform — web (Next.js) & mobile (Expo) from a single Turborepo",
-        "Automated nudge & re-engagement email pipelines via Resend"
-      ],
-      logo: networkingPilotLogo,
-      status: "2025 · Live · Shipped",
-      techStack: ["Next.js", "Expo", "Supabase", "Gemini AI", "Turborepo", "Resend", "TypeScript"],
-      link: "https://networkingpilot.ca",
-      caseStudyLink: "/networking-pilot",
     },
   ];
 
