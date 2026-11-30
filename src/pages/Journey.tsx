@@ -62,12 +62,6 @@ const Journey = () => {
       icon: Rocket,
     },
     {
-      date: "Sep 2024 - Mar 2026",
-      title: "Peer Mentor - Yorkville University",
-      description: "Mentored first-year students in academics, campus life, and career planning.",
-      icon: Heart,
-    },
-    {
       date: "Apr 2023 - Mar 2026",
       title: "BBA in Project Management - Yorkville University",
       description: "Bachelor of Business Administration (BBA), Project Management. Graduated March 2026. Certifications: Agile Project Management (Google, 2024), Project Management Foundations (LinkedIn Learning, 2024), and Digital Transformation (University of Waterloo, Oct - Dec 2025, completed).",
