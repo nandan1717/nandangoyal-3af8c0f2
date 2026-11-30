@@ -252,6 +252,8 @@ const Home = () => {
                     "Jira, Microsoft 365, Docs, Sheets, PowerPoint",
                     "HTML/CSS/JavaScript, Python/Flask",
                     "API integration, AI-assisted prototyping",
+                    "AI agent & task automation",
+                    "Automated pipelines: content reels, job applications, apartment search, language learning",
                   ],
                 },
                 {
