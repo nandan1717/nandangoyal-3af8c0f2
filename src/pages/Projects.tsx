@@ -34,7 +34,7 @@ const Projects = () => {
   const projects = [
     {
       title: "ISupportYou",
-      org: "Client Delivery — Solo Developer",
+      org: "Project Management Internship, I Support Your Business",
       highlights: [
         "Built a full multi-page website for a global support program's 7-pillar ecosystem",
         "Integrated Proximy API client-side for live, searchable, sortable events — no backend",
@@ -43,7 +43,7 @@ const Projects = () => {
         "Responsive across mobile, tablet, and desktop — shipped on time and on scope"
       ],
       icon: Briefcase,
-      status: "2025 · Shipped & Live",
+      status: "Feb 2025 – Mar 2026",
       techStack: ["HTML", "CSS", "JavaScript", "Bootstrap 5", "Proximy API"],
       link: "https://www.isupportyouprogram.com",
       caseStudyLink: "/isupportyou",
@@ -70,7 +70,7 @@ const Projects = () => {
     },
     {
       title: "Networking Pilot",
-      org: "Solo Builder — Product, Design & Engineering",
+      org: "Founder & Product Manager",
       highlights: [
         "AI alignment score per event based on resume analysis",
         "Personalized elevator pitch per event with tone toggle (Pro / Casual / Bold)",
@@ -80,7 +80,7 @@ const Projects = () => {
         "Automated nudge & re-engagement email pipelines via Resend"
       ],
       logo: networkingPilotLogo,
-      status: "2025 · Shipped",
+      status: "2025 · Live · Shipped",
       techStack: ["Next.js", "Expo", "Supabase", "Gemini AI", "Turborepo", "Resend", "TypeScript"],
       link: "https://networkingpilot.ca",
       caseStudyLink: "/networking-pilot",

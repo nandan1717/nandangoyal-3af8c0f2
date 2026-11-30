@@ -45,15 +45,15 @@ const Footer = () => {
           <div className="lg:col-span-5 space-y-8">
             <NavLink to="/" className="inline-block">
               <h2 className="text-4xl sm:text-5xl font-black text-white tracking-tighter hover:text-accent transition-colors">
-                Nandan<span className="text-accent">Goyal</span>.
+                Nandan <span className="text-accent">Goyal</span>.
               </h2>
             </NavLink>
             <p className="text-lg text-foreground/70 font-medium leading-relaxed max-w-md">
-              Aspiring Agile Project Manager & Vibe Coder. Merging strategic vision with technical execution to build high-impact platforms.
+              Area Manager, builder, and relentless learner. Building products, leading teams, and learning relentlessly.
             </p>
             <div className="flex items-center gap-2 text-foreground/80 font-medium bg-white/5 w-fit px-4 py-2 rounded-full border border-white/10">
               <MapPin className="w-5 h-5 text-accent" />
-              <span>Surrey, Canada</span>
+              <span>Hamilton, Canada</span>
             </div>
           </div>
 

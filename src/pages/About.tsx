@@ -132,6 +132,9 @@ const About = () => {
                     <p>
                       I'm not perfect. I don't have it all figured out. But I'm moving step by step, brick by brick, driven by a relentless spirit of growth and resilience.
                     </p>
+                    <p>
+                      I also run daily AI-powered content pipelines across 6 Instagram accounts, from research and scripting to voiceover, editing and posting.
+                    </p>
                   </div>
                 </div>
               </motion.section>
@@ -285,15 +288,15 @@ const About = () => {
                             <Target className="w-6 h-6 text-accent group-hover:text-background transition-colors duration-500" />
                           </div>
                           <h3 className="text-2xl font-bold text-white group-hover:text-accent transition-colors">
-                            Next Milestone
+                            Area Manager @ Amazon
                           </h3>
                         </div>
                         <div className="inline-block px-4 py-2 rounded-full bg-white/5 border border-white/10 text-sm font-bold text-foreground/60 whitespace-nowrap self-start">
-                          In Progress
+                          Hamilton, ON
                         </div>
                       </div>
                       <p className="text-lg text-foreground/80 leading-relaxed">
-                        Bringing this exact blend of high-value people leadership, technical execution, and relentless adaptability into fast-moving, high-stakes environments — specifically targeting technical operations or product management roles.
+                        Leading frontline operations at YHM1 (Sortable), Amazon's Hamilton site: safety, quality, and productivity on the floor, with a team of associates. Joined through Amazon's University Operations (AUTA) early career program.
                       </p>
                     </div>
                   </motion.div>

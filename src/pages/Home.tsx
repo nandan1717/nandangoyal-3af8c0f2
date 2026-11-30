@@ -17,7 +17,7 @@ const Home = () => {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Nandan Goyal",
-    "jobTitle": "Project Management Student & Tech Consultant",
+    "jobTitle": "Area Manager, Amazon",
     "url": "https://nandangoyal.me",
     "sameAs": [
       "https://linkedin.com/in/nandan-goyal-577b47226"
@@ -31,8 +31,8 @@ const Home = () => {
     "telephone": "+1-604-369-7940",
     "address": {
       "@type": "PostalAddress",
-      "addressLocality": "Surrey",
-      "addressRegion": "BC",
+      "addressLocality": "Hamilton",
+      "addressRegion": "ON",
       "addressCountry": "CA"
     }
   };
@@ -42,7 +42,7 @@ const Home = () => {
     "@type": "WebSite",
     "name": "Nandan Goyal Portfolio",
     "url": "https://nandangoyal.me",
-    "description": "Portfolio of Nandan Goyal - BBA Project Management Student, Tech Consultant, and Agile PM Intern",
+    "description": "Portfolio of Nandan Goyal - Area Manager at Amazon, builder, and BBA Project Management graduate (Yorkville University)",
     "author": {
       "@type": "Person",
       "name": "Nandan Goyal"
@@ -62,8 +62,8 @@ const Home = () => {
   return (
     <div className="min-h-screen bg-background relative overflow-hidden text-foreground selection:bg-accent selection:text-accent-foreground">
       <SEO
-        title="Nandan Goyal | Product Manager & Builder | Surrey, BC"
-        description="Product Manager and builder based in Surrey, BC. BBA in Project Management (Yorkville University). Built Networking Pilot — an AI-powered event matching platform — and delivered client web products. Background in operations leadership, Agile delivery, and full-stack development. Open to PM and Marketing Operations roles."
+        title="Nandan Goyal | Area Manager & Builder | Hamilton, ON"
+        description="Area Manager at Amazon and builder based in Hamilton, Ontario. BBA in Project Management (Yorkville University). Built Networking Pilot, an AI-powered event matching platform, and delivered client web products. Background in operations leadership, Agile delivery, and full-stack development."
         canonical="https://nandangoyal.me"
         structuredData={[personSchema, websiteSchema]}
       />
@@ -90,7 +90,7 @@ const Home = () => {
             >
               <div className="inline-flex items-center gap-3 bg-white/5 backdrop-blur-md px-5 py-2.5 rounded-full border border-white/10 shadow-2xl">
                 <div className="w-2 h-2 rounded-full bg-accent animate-ping" />
-                <span className="text-sm font-medium text-foreground/80 tracking-wide uppercase">Open to Opportunities · May 2026</span>
+                <span className="text-sm font-medium text-foreground/80 tracking-wide uppercase">Area Manager @ Amazon · Hamilton, ON</span>
               </div>
 
               <h1 className="text-4xl sm:text-5xl md:text-7xl font-black leading-[1.1] tracking-tighter text-white drop-shadow-2xl">
@@ -99,7 +99,11 @@ const Home = () => {
               </h1>
 
               <p className="text-lg sm:text-xl md:text-2xl text-foreground/70 font-medium max-w-2xl leading-relaxed">
-                Customer Service Manager Walmart | VP, YU Creators Club | BBA Project Management Graduate | Technical Founder @ NetworkingPilot
+                Area Manager, Amazon | BBA Project Management, Yorkville University
+              </p>
+
+              <p className="text-lg md:text-xl text-foreground/60 font-medium max-w-2xl leading-relaxed">
+                Hey, I'm Nandan Goyal, an operations leader and builder based in Hamilton, Ontario. From leading teams on the floor at Amazon and Walmart to shipping AI-powered products, I turn ideas into real, measurable impact.
               </p>
 
               <div className="flex flex-wrap gap-4 pt-4">
@@ -174,8 +178,8 @@ const Home = () => {
                 <p className="text-foreground/60">As VP of YU Creators Club, fostering innovation.</p>
               </div>
               <div className="space-y-4 border-l-2 border-accent/30 pl-6 hover:border-accent transition-colors">
-                <div className="text-6xl sm:text-7xl font-black text-white">5k<span className="text-accent">+</span></div>
-                <h4 className="text-xl font-bold text-foreground/90 uppercase tracking-widest">5-Star Ratings</h4>
+                <div className="text-5xl sm:text-6xl font-black text-white">Top<span className="text-accent">-Rated</span></div>
+                <h4 className="text-xl font-bold text-foreground/90 uppercase tracking-widest">Customer Service</h4>
                 <span className="text-xs font-semibold text-accent/80 uppercase tracking-[0.2em]">at Walmart</span>
                 <p className="text-foreground/60">Delivered outstanding customer satisfaction.</p>
               </div>
@@ -188,10 +192,10 @@ const Home = () => {
 
               {/* Row 2 – New Impact Figures */}
               <div className="space-y-4 border-l-2 border-accent/30 pl-6 hover:border-accent transition-colors">
-                <div className="text-6xl sm:text-7xl font-black text-white">2 <span className="text-accent">Yrs</span></div>
+                <div className="text-5xl sm:text-6xl font-black text-white">Under 3 <span className="text-accent">Yrs</span></div>
                 <h4 className="text-xl font-bold text-foreground/90 uppercase tracking-widest">Cashier to Manager</h4>
                 <span className="text-xs font-semibold text-accent/80 uppercase tracking-[0.2em]">at Walmart</span>
-                <p className="text-foreground/60">Rapidly excelled from Cashier to Customer Service Manager at Walmart. Earned 5,000+ five-star ratings and onboarded 5+ new team members.</p>
+                <p className="text-foreground/60">Promoted from Cashier to Customer Service Manager in under 3 years, leading front-end operations and a team of 25+ associates at Walmart. Onboarded 5+ new team members.</p>
               </div>
               <div className="space-y-4 border-l-2 border-accent/30 pl-6 hover:border-accent transition-colors">
                 <div className="text-6xl sm:text-7xl font-black text-white">70<span className="text-accent">%</span></div>
@@ -245,7 +249,7 @@ const Home = () => {
                   title: "Technical",
                   icon: Code,
                   skills: [
-                    "Jira, Microsoft Office 360, Docs, Sheets, PowerPoint",
+                    "Jira, Microsoft 365, Docs, Sheets, PowerPoint",
                     "HTML/CSS/JavaScript, Python/Flask",
                     "API integration, AI-assisted prototyping",
                   ],
@@ -496,7 +500,7 @@ const Home = () => {
               {[
                 { title: "Microsoft Power Platform (PL-900)", org: "Microsoft", status: "In Progress", icon: Award },
                 { title: "CAPM Certification", org: "Project Management Institute", status: "In Progress", icon: Award },
-                { title: "Digital Transformation", org: "University of Waterloo", status: "Oct - Dec 2025", icon: BookOpen },
+                { title: "Digital Transformation", org: "University of Waterloo", status: "Completed, Oct - Dec 2025", icon: BookOpen },
                 { title: "Full Stack Web Development", org: "Bangalore Computer Education", status: "2023", icon: Code }
               ].map((cert, index) => (
                 <motion.div

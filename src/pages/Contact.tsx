@@ -40,13 +40,13 @@ const Contact = () => {
     {
       icon: Linkedin,
       label: "LinkedIn",
-      value: "linkedin.com/in/nandan-goyal",
+      value: "linkedin.com/in/nandan-goyal-577b47226",
       href: "https://linkedin.com/in/nandan-goyal-577b47226",
     },
     {
       icon: MapPin,
       label: "Location",
-      value: "Surrey, BC",
+      value: "Hamilton, Ontario, Canada",
       href: null,
     },
   ];
@@ -54,8 +54,8 @@ const Contact = () => {
   return (
     <div className="min-h-screen bg-background relative overflow-hidden text-foreground selection:bg-accent selection:text-foreground">
       <SEO 
-        title="Contact Nandan Goyal | Product Manager & Builder"
-        description="Get in touch with Nandan Goyal. Product Manager and builder based in Surrey, BC. Open to PM and Marketing Operations roles."
+        title="Contact Nandan Goyal | Area Manager & Builder"
+        description="Get in touch with Nandan Goyal. Area Manager at Amazon and builder based in Hamilton, Ontario. Open to collaborations, conversations, and interesting projects."
         canonical="https://nandangoyal.me/contact"
         structuredData={[breadcrumbSchema]}
       />
@@ -80,8 +80,7 @@ const Contact = () => {
                 Let's <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent to-orange-300">Talk</span>.
               </h1>
               <p className="text-xl md:text-2xl text-foreground/70 font-medium leading-relaxed max-w-2xl mx-auto">
-                I'm not hard to find. If you want to talk about projects, ideas, collaboration, 
-                or even just life, here's how.
+                I'm an Area Manager at Amazon in Hamilton, Ontario. I'm always open to collaborations, conversations, and interesting projects. If you want to talk, here's how.
               </p>
             </motion.div>
 

@@ -46,7 +46,7 @@ const Skills = () => {
       title: "Technical",
       icon: Code,
       skills: [
-        "Jira, Microsoft Office 360, Docs, Sheets, PowerPoint",
+        "Jira, Microsoft 365, Docs, Sheets, PowerPoint",
         "HTML/CSS/JavaScript, Python/Flask",
         "API integration, AI-assisted prototyping",
       ],
