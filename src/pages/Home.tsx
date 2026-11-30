@@ -243,6 +243,8 @@ const Home = () => {
                     "Team onboarding and delegation",
                     "Cross-functional coordination",
                     "Stakeholder communication",
+                    "Amazon Leadership Principles I lead by:",
+                    "Customer Obsession, Ownership, Bias for Action, Deliver Results",
                   ],
                 },
                 {
@@ -300,6 +302,17 @@ const Home = () => {
                           </li>
                         ))}
                       </ul>
+
+                      {category.title === "Leadership" && (
+                        <a
+                          href="https://www.amazon.jobs/content/en/our-workplace/leadership-principles"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-block mt-6 text-accent font-semibold text-lg hover:underline"
+                        >
+                          See all 16 Amazon Leadership Principles
+                        </a>
+                      )}
                     </div>
                   </motion.div>
                 );
