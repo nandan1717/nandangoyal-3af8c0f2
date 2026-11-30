@@ -515,7 +515,6 @@ const Home = () => {
 
             <div className="space-y-6">
               {[
-                { title: "Microsoft Power Platform (PL-900)", org: "Microsoft", status: "In Progress", icon: Award },
                 { title: "CAPM Certification", org: "Project Management Institute", status: "In Progress", icon: Award },
                 { title: "Digital Transformation", org: "University of Waterloo", status: "Completed, Oct - Dec 2025", icon: BookOpen },
                 { title: "Full Stack Web Development", org: "Bangalore Computer Education", status: "2023", icon: Code }

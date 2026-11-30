@@ -66,7 +66,7 @@ const Skills = () => {
     <div className="min-h-screen bg-background relative overflow-hidden text-foreground selection:bg-accent selection:text-foreground">
       <SEO 
         title="Technical Skills & Expertise | Nandan Goyal | PM & Tech Consulting"
-        description="Skills and certifications: Agile/Scrum, Jira, React/TypeScript, Python/Flask, Microsoft Power Platform (PL-900), CAPM certification. Project management and full-stack development expertise."
+        description="Skills and certifications: Agile/Scrum, Jira, React/TypeScript, Python/Flask, CAPM certification. Project management and full-stack development expertise."
         canonical="https://nandangoyal.me/skills"
         structuredData={[breadcrumbSchema]}
       />
@@ -157,16 +157,11 @@ const Skills = () => {
               <div className="grid sm:grid-cols-2 gap-x-12 gap-y-6 relative z-10">
                 <div className="flex flex-col gap-2 p-4 rounded-xl hover:bg-white/5 transition-colors border border-transparent hover:border-white/10">
                   <span className="text-xs font-bold text-accent tracking-widest uppercase">In Progress</span>
-                  <p className="text-white font-medium text-lg">Microsoft Power Platform Fundamentals (PL-900)</p>
-                </div>
-                
-                <div className="flex flex-col gap-2 p-4 rounded-xl hover:bg-white/5 transition-colors border border-transparent hover:border-white/10">
-                  <span className="text-xs font-bold text-accent tracking-widest uppercase">In Progress</span>
                   <p className="text-white font-medium text-lg">Certified Associate in Project Management (CAPM), PMI</p>
                 </div>
-                
+
                 <div className="flex flex-col gap-2 p-4 rounded-xl hover:bg-white/5 transition-colors border border-transparent hover:border-white/10">
-                  <span className="text-xs font-bold text-accent tracking-widest uppercase">In Progress</span>
+                  <span className="text-xs font-bold text-accent tracking-widest uppercase">Completed</span>
                   <p className="text-white font-medium text-lg">Digital Transformation</p>
                   <p className="text-foreground/50 text-sm">University of Waterloo</p>
                 </div>
