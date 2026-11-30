@@ -178,10 +178,10 @@ const Home = () => {
                 <p className="text-foreground/60">As VP of YU Creators Club, fostering innovation.</p>
               </div>
               <div className="space-y-4 border-l-2 border-accent/30 pl-6 hover:border-accent transition-colors">
-                <div className="text-5xl sm:text-6xl font-black text-white">Top<span className="text-accent">-Rated</span></div>
-                <h4 className="text-xl font-bold text-foreground/90 uppercase tracking-widest">Customer Service</h4>
+                <div className="text-6xl sm:text-7xl font-black text-white">5,000<span className="text-accent">+</span></div>
+                <h4 className="text-xl font-bold text-foreground/90 uppercase tracking-widest">Five-Star Ratings</h4>
                 <span className="text-xs font-semibold text-accent/80 uppercase tracking-[0.2em]">at Walmart</span>
-                <p className="text-foreground/60">Delivered outstanding customer satisfaction.</p>
+                <p className="text-foreground/60">Five-star customer ratings earned at the Walmart front end for top-tier service.</p>
               </div>
               <div className="space-y-4 border-l-2 border-accent/30 pl-6 hover:border-accent transition-colors">
                 <div className="text-6xl sm:text-7xl font-black text-white">10<span className="text-accent">+</span></div>
