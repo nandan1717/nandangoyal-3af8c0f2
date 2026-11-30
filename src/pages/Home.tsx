@@ -5,7 +5,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
 import { motion, AnimatePresence } from "framer-motion";
-import { Award, BookOpen, Code, Briefcase, Brain, Users, Rocket, Shield, Cpu, ArrowRight, ExternalLink } from "lucide-react";
+import { Award, BookOpen, Code, Briefcase, Brain, Users, Rocket, Shield, Cpu, ArrowRight, ExternalLink, GraduationCap, Target } from "lucide-react";
 import carousel2 from "@/assets/carousel-2.jpeg";
 import carousel3 from "@/assets/carousel-3.jpeg";
 import carousel4 from "@/assets/carousel-4.jpeg";
@@ -515,9 +515,11 @@ const Home = () => {
 
             <div className="space-y-6">
               {[
+                { title: "BBA in Project Management", org: "Yorkville University", status: "Completed, Mar 2026", icon: GraduationCap },
                 { title: "CAPM Certification", org: "Project Management Institute", status: "In Progress", icon: Award },
                 { title: "Digital Transformation", org: "University of Waterloo", status: "Completed, Oct - Dec 2025", icon: BookOpen },
-                { title: "Full Stack Web Development", org: "Bangalore Computer Education", status: "2023", icon: Code }
+                { title: "Full Stack Web Development", org: "Bangalore Computer Education", status: "2023", icon: Code },
+                { title: "MBA", org: "Future Goal", status: "Planned", icon: Target }
               ].map((cert, index) => (
                 <motion.div
                   key={index}
