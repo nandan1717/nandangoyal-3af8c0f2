@@ -64,7 +64,7 @@ const Journey = () => {
     {
       date: "Apr 2023 - Mar 2026",
       title: "BBA in Project Management - Yorkville University",
-      description: "Bachelor of Business Administration (BBA), Project Management. Graduated March 2026. Also completed Digital Transformation at the University of Waterloo (Oct - Dec 2025).",
+      description: "Bachelor of Business Administration (BBA), Project Management. Graduated March 2026. Learned the practical way: interning, working, building through college courses, and attending PM events with CWCC PMP. Also completed Digital Transformation at the University of Waterloo (Oct - Dec 2025).",
       icon: GraduationCap,
     },
   ];
