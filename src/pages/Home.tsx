@@ -244,7 +244,7 @@ const Home = () => {
                     "Cross-functional coordination",
                     "Stakeholder communication",
                     "Amazon Leadership Principles I lead by:",
-                    "Customer Obsession, Ownership, Bias for Action, Deliver Results",
+                    "Ownership, Bias for Action",
                   ],
                 },
                 {
@@ -265,6 +265,8 @@ const Home = () => {
                     "Rapid prototyping, iterative development",
                     "Actionable recommendations",
                     "Empathy, conflict resolution, survey design",
+                    "Amazon Leadership Principles I lead by:",
+                    "Customer Obsession, Deliver Results",
                   ],
                 },
               ].map((category, index) => {
@@ -303,7 +305,7 @@ const Home = () => {
                         ))}
                       </ul>
 
-                      {category.title === "Leadership" && (
+                      {(category.title === "Leadership" || category.title === "Analysis & Customer Service") && (
                         <a
                           href="https://www.amazon.jobs/content/en/our-workplace/leadership-principles"
                           target="_blank"
