@@ -234,6 +234,9 @@ const Home = () => {
                   skills: [
                     "Agile methodology, sprint planning",
                     "Risk and timeline management",
+                    "Scope, backlog and priority management",
+                    "Resource planning and scheduling",
+                    "KPI tracking and process improvement",
                   ],
                 },
                 {
