@@ -516,9 +516,9 @@ const Home = () => {
             <div className="space-y-6">
               {[
                 { title: "BBA in Project Management", org: "Yorkville University", status: "Completed, Mar 2026", icon: GraduationCap },
-                { title: "CAPM Certification", org: "Project Management Institute", status: "In Progress", icon: Award },
                 { title: "Digital Transformation", org: "University of Waterloo", status: "Completed, Oct - Dec 2025", icon: BookOpen },
                 { title: "Full Stack Web Development", org: "Bangalore Computer Education", status: "2023", icon: Code },
+                { title: "CAPM Certification", org: "Project Management Institute", status: "In Progress", icon: Award },
                 { title: "MBA", org: "Future Goal", status: "Planned", icon: Target }
               ].map((cert, index) => (
                 <motion.div
